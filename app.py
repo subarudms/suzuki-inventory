@@ -91,7 +91,7 @@ def parse_inventory_pdf(pdf_bytes):
     請只輸出純 JSON 陣列（不要加上任何解釋文字）。
     """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=[
             types.Part.from_bytes(data=pdf_bytes, mime_type="application/pdf"),
             prompt
